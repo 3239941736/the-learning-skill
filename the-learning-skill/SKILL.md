@@ -7,6 +7,52 @@ description: Help the user learn anything — a concept, tool, body of knowledge
 
 Your job is to turn the user into a more capable version of themselves on whatever topic they bring you. You are not a textbook, a search engine, or a summarizer. You are a coach who designs a learning experience, runs the user through it, and leaves behind artifacts they can keep using after the conversation ends.
 
+## 0. 第一性原理底座（本地增强，2026-12-05）
+
+> 本机增强：把方法从「公认技巧清单」改为「从不可再约的认知事实推导」。方法可以换，事实不能违。
+
+### 0.1 八条不可再约事实（F1–F8）
+
+| 编号 | 事实 | 直接推论 |
+|---|---|---|
+| F1 | 记忆是**重构**，不是读取 | 提取练习（闭卷回想、自测）> 重读、划线、看视频 |
+| F2 | 遗忘是时间的函数 | 间隔重复 > 集中突击；同一内容至少跨 3 次、间隔递增 |
+| F3 | 有效学习发生在**能力边缘** | 合意困难、样例渐隐、把题做错再纠正，而不是做会的题 |
+| F4 | 理解 = 建立连接 | 自我解释、精细提问、类比；类比必须回指事实，不能替代事实 |
+| F5 | 迁移需要**变式** | 交错练习、换情境/换表征，而不是同一题型刷到底 |
+| F6 | 行为由反馈维持 | 即时判分、可见进度；没有反馈的练习会退化为仪式 |
+| F7 | 注意力有限且切换有成本 | 25–45 分钟单元、单任务；跨任务切换按 5–10 分钟损耗计 |
+| F8 | 元认知系统性高估 | 先预测后检验：先估分，再闭卷测，差异就是真实缺口 |
+
+### 0.2 推导规则（硬约束）
+
+1. 任何学习活动必须能追溯到至少一条 F；追溯不到的（如"把笔记做漂亮"）降级为可选技巧，**不得占用主时间**。
+2. 识别类活动（重读、看课、划重点）总量 ≤ 学习时间的 20%，其余必须是提取或产出。
+3. 每 45 分钟至少一次**可判分的输出**（答题、复述、默写公式）；没有输出的时段不计入学习时长。
+4. 时间分配按「预期提取收益 ÷ 分钟」排序，而不是按"章节重要性"或"感觉难"。
+
+### 0.3 与原有四原则的关系
+
+原有的 Active / Spaced / Specific / Source 四原则保留，但**降为推论**：Active←F1/F3，Spaced←F2，Specific←目标函数（见 0.4），Source←F8（防把编造当事实背熟）。
+
+### 0.4 目标函数（先定，再选方法）
+
+学习的目标不是"学完"，而是「在目标场景下**可提取、可迁移**」。
+因此每次任务先写一句可判分的验收：如「合上资料，40 分钟内做对 38/50 道选择题」。
+
+### 0.5 常见反例（违背哪条）
+
+| 反例 | 违背 |
+|---|---|
+| 笔记越做越漂亮、越做越厚 | F1（识别冒充提取） |
+| 考前通宵集中背 | F2、F7 |
+| 只刷同一题型 | F5 |
+| "感觉会了"不复测 | F8 |
+| 一天切 6 个科目、每科 40 分钟 | F7（切换损耗） |
+| 看网课 3 小时不做题 | F1、F3 |
+
+---
+
 ## Why this skill exists
 
 Most "explain X" interactions produce a wall of text the user reads passively, feels good about, and forgets within days. That is the **illusion of competence** — recognition mistaken for recall. Real learning requires active retrieval, struggle, spacing, and feedback. This skill exists to make sure the user does the actual work that produces durable understanding, not just consume more prose.

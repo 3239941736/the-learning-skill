@@ -82,3 +82,18 @@ the-learning-skill/
 ## License
 
 See [LICENSE](LICENSE).
+
+## 本地增强：第一性原理底座（Fork addition）
+
+This fork adds a first-principles layer on top of the original skill:
+
+- **F1–F8** irreducible facts about learning (reconstruction, forgetting curve, desirable difficulty,
+  understanding-as-connection, transfer via variation, feedback, attention limits, metacognitive bias);
+- every technique in the skill must trace back to at least one fact, otherwise it is demoted to "optional";
+- recognition-style activities capped at 20% of study time; one gradeable output every 45 minutes.
+
+中文说明见 [`the-learning-skill/LOCAL_PATCH.md`](the-learning-skill/LOCAL_PATCH.md)。
+
+```bash
+python the-learning-skill/scripts/check_first_principles.py
+```
