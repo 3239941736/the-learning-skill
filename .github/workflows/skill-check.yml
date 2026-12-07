@@ -1,0 +1,41 @@
+name: skill-check
+# 上游同步可能覆盖 SKILL.md 里的「第一性原理底座」，此工作流在每次 push/PR 时自检。
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  first-principles-patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: 补丁完整性
+        run: python the-learning-skill/scripts/check_first_principles.py
+
+      - name: 自检器有效性
+        run: python the-learning-skill/scripts/check_first_principles.py --selftest
+
+      - name: SKILL.md frontmatter 与章节
+        run: |
+          python - <<'PY'
+          import io, sys
+          p = "the-learning-skill/SKILL.md"
+          s = io.open(p, encoding="utf-8").read()
+          ok = True
+          for key in ("name:", "description:"):
+              if key not in s.split("---")[1]:
+                  print("缺少 frontmatter 字段:", key); ok = False
+          if "## Why this skill exists" not in s:
+              print("缺少上游主章节 Why this skill exists"); ok = False
+          if "\ufffd" in s:
+              print("存在乱码 U+FFFD"); ok = False
+          print("frontmatter/章节检查:", "PASS" if ok else "FAIL")
+          sys.exit(0 if ok else 1)
+          PY
