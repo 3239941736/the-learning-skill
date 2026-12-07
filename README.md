@@ -1,5 +1,8 @@
 ﻿# the-learning-skill
 
+[![skill-check](https://github.com/3239941736/the-learning-skill/actions/workflows/skill-check.yml/badge.svg)](https://github.com/3239941736/the-learning-skill/actions/workflows/skill-check.yml)
+
+
 A portable [Agent Skill](https://www.anthropic.com/news/skills) that turns Claude (or any compatible agent) into a study coach. Instead of dumping a wall of text in response to "teach me X", it runs a real learning session: framing the goal, ingesting source material, diagnosing gaps, picking proven techniques (Feynman, first-principles, active recall, spaced repetition, deliberate practice), running the first session live, and leaving behind durable artifacts you can use offline.
 
 ## What you get
@@ -99,4 +102,3 @@ python the-learning-skill/scripts/check_first_principles.py
 ```
 # the-learning-skill
 
-[![skill-check](https://github.com/3239941736/the-learning-skill/actions/workflows/skill-check.yml/badge.svg)](https://github.com/3239941736/the-learning-skill/actions/workflows/skill-check.yml)
